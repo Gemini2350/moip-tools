@@ -200,6 +200,17 @@ const TOOLS = [
          shots: [
             {file: "macos-menu.png", caption: "The switch"},
             {file: "macos-status.png", caption: "Status dialog"}
+         ]},
+        {slug: "dante-control-dissector", name: "Dante Control Dissector", repo: "dante-control-dissector",
+         text: "Wireshark Lua plugin that decodes Dante device control traffic — ARC (UDP 4440) and ConMon (8700/8702/8708) — into named commands and decoded fields.",
+         tags: ["Wireshark", "Dante", "AES67"],
+         features: [
+            "Names the command in the packet list instead of just 'UDP': create and delete flows, receive a channel, device settings, clock status.",
+            "Decodes the known fields in the detail tree: opcode, flow id, channels, source and destination, RTP port, multicast address, latency, sample rate, PTP clock status.",
+            "Marks unproven readings with a '?' and shows unexplained bytes as 'not decoded'.",
+            "Display filters dante_arc and dante_cm; filter by opcode (e.g. dante_arc.opcode == 0x2601) or on refused commands (dante_arc.refused).",
+            "Field maps reverse-engineered from own captures; command and setting names cross-referenced with the open-source netaudio project.",
+            "Dante is a trademark of Audinate. Independent and unofficial."
          ]}
     ]},
     {group: "PTP & network", items: [
